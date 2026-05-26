@@ -1,0 +1,31 @@
+{
+  "experiment_id": "S02",
+  "strategy": "quiescence",
+  "load": "high",
+  "n_trials": 50,
+  "latency_mean_ms": 10.8443,
+  "latency_std_ms": 2.2075,
+  "latency_ci95": [
+    10.2324,
+    11.4562
+  ],
+  "latency_p5_ms": 10.0,
+  "latency_p95_ms": 15.8515,
+  "unavail_mean_ms": 10.0,
+  "unavail_ci95": [
+    10.0,
+    10.0
+  ],
+  "miss_rate_mean": 0.000465,
+  "miss_rate_ci95": [
+    -0.000437,
+    0.001368
+  ],
+  "css_score": 0.1869,
+  "rta_predicted_unsafe": true,
+  "sim_observed_unsafe": true,
+  "update_aborted_rate": 0.0,
+  "control_violation_rate": 0.14,
+  "monitor_coverage_deadline": 1.0,
+  "monitor_coverage_cv": 0.0
+}

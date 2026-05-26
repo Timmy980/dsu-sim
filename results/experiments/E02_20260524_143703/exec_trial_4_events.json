@@ -1,0 +1,141 @@
+[
+  {
+    "timestamp_ms": 0.0,
+    "event_type": "trial_start",
+    "component": "orchestrator",
+    "metadata": {
+      "trial": 4,
+      "seed": 4
+    }
+  },
+  {
+    "timestamp_ms": 15.0,
+    "event_type": "process_launched",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26656,
+      "cmd": [
+        "C:\\Users\\timad\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "systems/baseline/app.py"
+      ]
+    }
+  },
+  {
+    "timestamp_ms": 515.0,
+    "event_type": "process_ready",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26656
+    }
+  },
+  {
+    "timestamp_ms": 531.0,
+    "event_type": "warmup_start",
+    "component": "orchestrator",
+    "metadata": {
+      "warmup_sec": 3
+    }
+  },
+  {
+    "timestamp_ms": 3547.0,
+    "event_type": "warmup_done",
+    "component": "orchestrator",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 3656.0,
+    "event_type": "workload_start",
+    "component": "orchestrator",
+    "metadata": {
+      "type": "http"
+    }
+  },
+  {
+    "timestamp_ms": 8672.0,
+    "event_type": "update_trigger",
+    "component": "orchestrator",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 8672.0,
+    "event_type": "update_trigger",
+    "component": "updater",
+    "metadata": {
+      "strategy": "restart"
+    }
+  },
+  {
+    "timestamp_ms": 8672.0,
+    "event_type": "drain_start",
+    "component": "updater",
+    "metadata": {
+      "strategy": "restart"
+    }
+  },
+  {
+    "timestamp_ms": 8672.0,
+    "event_type": "process_stopped",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26656
+    }
+  },
+  {
+    "timestamp_ms": 8672.0,
+    "event_type": "drain_done",
+    "component": "updater",
+    "metadata": {
+      "downtime_start_ms": 0.0
+    }
+  },
+  {
+    "timestamp_ms": 8687.0,
+    "event_type": "process_launched",
+    "component": "launcher",
+    "metadata": {
+      "pid": 27080,
+      "cmd": [
+        "C:\\Users\\timad\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "systems/updated/app.py"
+      ]
+    }
+  },
+  {
+    "timestamp_ms": 9203.0,
+    "event_type": "process_ready",
+    "component": "launcher",
+    "metadata": {
+      "pid": 27080
+    }
+  },
+  {
+    "timestamp_ms": 9203.0,
+    "event_type": "patch_applied",
+    "component": "updater",
+    "metadata": {
+      "strategy": "restart"
+    }
+  },
+  {
+    "timestamp_ms": 9203.0,
+    "event_type": "resumed",
+    "component": "updater",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 31265.0,
+    "event_type": "process_stopped",
+    "component": "launcher",
+    "metadata": {
+      "pid": 27080
+    }
+  },
+  {
+    "timestamp_ms": 31265.0,
+    "event_type": "trial_end",
+    "component": "orchestrator",
+    "metadata": {
+      "trial": 4
+    }
+  }
+]

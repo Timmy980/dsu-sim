@@ -1,0 +1,31 @@
+{
+  "experiment_id": "E03",
+  "strategy": "restart",
+  "workload": "http",
+  "n_trials": 5,
+  "update_latency_mean_ms": 549.8,
+  "update_latency_std_ms": 42.0381,
+  "update_latency_ci95": [
+    512.952,
+    586.648
+  ],
+  "update_latency_p95_ms": 625.0,
+  "downtime_mean_ms": 534.0,
+  "downtime_std_ms": 41.9285,
+  "downtime_ci95": [
+    497.248,
+    570.752
+  ],
+  "recovery_time_mean_ms": 0.0,
+  "cpu_utilization_mean": 7.5942,
+  "memory_usage_mean_mb": 19.2512,
+  "response_latency_mean_ms": 23.3553,
+  "response_latency_p95_ms": 35.0,
+  "throughput_mean": 69.9225,
+  "throughput_degradation": 0.0549,
+  "context_switches_mean": 1310.2,
+  "aborted_rate": 0.0,
+  "timeout_rate": 0.0,
+  "error_rate": 1.2,
+  "drop_rate": 0.0
+}

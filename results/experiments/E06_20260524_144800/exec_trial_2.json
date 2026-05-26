@@ -1,0 +1,19 @@
+{
+  "experiment_id": "E06",
+  "strategy": "quiescence",
+  "workload": "http",
+  "seed": 2,
+  "update_latency_ms": 3078.0,
+  "downtime_ms": 515.0,
+  "recovery_time_ms": 0.0,
+  "cpu_utilization_mean": 10.9372,
+  "memory_usage_mean_mb": 19.1644,
+  "response_latency_mean_ms": 21.2564,
+  "response_latency_p95_ms": 46.0,
+  "throughput_mean": 76.7737,
+  "dropped_requests": 0,
+  "timeout_count": 0,
+  "error_count": 1,
+  "context_switches": 2294,
+  "update_aborted": false
+}

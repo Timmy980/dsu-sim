@@ -1,0 +1,298 @@
+{
+  "default": [
+    {
+      "experiment_id": "E01",
+      "strategy": "restart",
+      "load": "normal",
+      "css_score": 0.2147
+    },
+    {
+      "experiment_id": "E02",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.219
+    },
+    {
+      "experiment_id": "E03",
+      "strategy": "restart",
+      "load": "sat",
+      "css_score": 0.7611
+    },
+    {
+      "experiment_id": "E04",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.1543
+    },
+    {
+      "experiment_id": "E05",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1802
+    },
+    {
+      "experiment_id": "E06",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.6543
+    },
+    {
+      "experiment_id": "E07",
+      "strategy": "livepatch",
+      "load": "normal",
+      "css_score": 0.0741
+    },
+    {
+      "experiment_id": "E08",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.15
+    },
+    {
+      "experiment_id": "E09",
+      "strategy": "livepatch",
+      "load": "sat",
+      "css_score": 0.6033
+    },
+    {
+      "experiment_id": "E10",
+      "strategy": "versioned",
+      "load": "normal",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "E11",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0005
+    },
+    {
+      "experiment_id": "E12",
+      "strategy": "versioned",
+      "load": "sat",
+      "css_score": 0.4901
+    }
+  ],
+  "availability": [
+    {
+      "experiment_id": "E01",
+      "strategy": "restart",
+      "load": "normal",
+      "css_score": 0.4453
+    },
+    {
+      "experiment_id": "E02",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4222
+    },
+    {
+      "experiment_id": "E03",
+      "strategy": "restart",
+      "load": "sat",
+      "css_score": 0.7747
+    },
+    {
+      "experiment_id": "E04",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.3361
+    },
+    {
+      "experiment_id": "E05",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3538
+    },
+    {
+      "experiment_id": "E06",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.5497
+    },
+    {
+      "experiment_id": "E07",
+      "strategy": "livepatch",
+      "load": "normal",
+      "css_score": 0.0741
+    },
+    {
+      "experiment_id": "E08",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.15
+    },
+    {
+      "experiment_id": "E09",
+      "strategy": "livepatch",
+      "load": "sat",
+      "css_score": 0.3033
+    },
+    {
+      "experiment_id": "E10",
+      "strategy": "versioned",
+      "load": "normal",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "E11",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0005
+    },
+    {
+      "experiment_id": "E12",
+      "strategy": "versioned",
+      "load": "sat",
+      "css_score": 0.2641
+    }
+  ],
+  "predictability": [
+    {
+      "experiment_id": "E01",
+      "strategy": "restart",
+      "load": "normal",
+      "css_score": 0.1827
+    },
+    {
+      "experiment_id": "E02",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2008
+    },
+    {
+      "experiment_id": "E03",
+      "strategy": "restart",
+      "load": "sat",
+      "css_score": 0.5376
+    },
+    {
+      "experiment_id": "E04",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.0992
+    },
+    {
+      "experiment_id": "E05",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.144
+    },
+    {
+      "experiment_id": "E06",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.4536
+    },
+    {
+      "experiment_id": "E07",
+      "strategy": "livepatch",
+      "load": "normal",
+      "css_score": 0.2223
+    },
+    {
+      "experiment_id": "E08",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.45
+    },
+    {
+      "experiment_id": "E09",
+      "strategy": "livepatch",
+      "load": "sat",
+      "css_score": 0.61
+    },
+    {
+      "experiment_id": "E10",
+      "strategy": "versioned",
+      "load": "normal",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "E11",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0016
+    },
+    {
+      "experiment_id": "E12",
+      "strategy": "versioned",
+      "load": "sat",
+      "css_score": 0.3663
+    }
+  ],
+  "equal": [
+    {
+      "experiment_id": "E01",
+      "strategy": "restart",
+      "load": "normal",
+      "css_score": 0.2297
+    },
+    {
+      "experiment_id": "E02",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2314
+    },
+    {
+      "experiment_id": "E03",
+      "strategy": "restart",
+      "load": "sat",
+      "css_score": 0.5449
+    },
+    {
+      "experiment_id": "E04",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.1561
+    },
+    {
+      "experiment_id": "E05",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1833
+    },
+    {
+      "experiment_id": "E06",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.4326
+    },
+    {
+      "experiment_id": "E07",
+      "strategy": "livepatch",
+      "load": "normal",
+      "css_score": 0.1235
+    },
+    {
+      "experiment_id": "E08",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.25
+    },
+    {
+      "experiment_id": "E09",
+      "strategy": "livepatch",
+      "load": "sat",
+      "css_score": 0.4222
+    },
+    {
+      "experiment_id": "E10",
+      "strategy": "versioned",
+      "load": "normal",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "E11",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0009
+    },
+    {
+      "experiment_id": "E12",
+      "strategy": "versioned",
+      "load": "sat",
+      "css_score": 0.4607
+    }
+  ]
+}

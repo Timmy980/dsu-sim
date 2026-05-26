@@ -1,0 +1,52 @@
+{
+  "experiment_id": "E07",
+  "strategy": "livepatch",
+  "load": "normal",
+  "schedulable": true,
+  "utilisation": 0.661,
+  "tasks": [
+    {
+      "name": "Control-A",
+      "wcrt": 6.5,
+      "deadline": 20.0,
+      "schedulable": true
+    },
+    {
+      "name": "Control-B",
+      "wcrt": 10.7,
+      "deadline": 40.0,
+      "schedulable": true
+    },
+    {
+      "name": "Sensor-Fusion",
+      "wcrt": 15.9,
+      "deadline": 50.0,
+      "schedulable": true
+    },
+    {
+      "name": "Monitor",
+      "wcrt": 30.8,
+      "deadline": 100.0,
+      "schedulable": true
+    },
+    {
+      "name": "Telemetry",
+      "wcrt": 57.1,
+      "deadline": 200.0,
+      "schedulable": true
+    },
+    {
+      "name": "Watchdog",
+      "wcrt": 67.0,
+      "deadline": 500.0,
+      "schedulable": true
+    },
+    {
+      "name": "Update-Manager",
+      "wcrt": null,
+      "deadline": 0.0,
+      "schedulable": null,
+      "note": "sporadic/background \u2014 excluded from RTA"
+    }
+  ]
+}

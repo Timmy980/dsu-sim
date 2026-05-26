@@ -1,0 +1,96 @@
+{
+  "simulation": {
+    "experiment_id": "E12",
+    "strategy": "versioned",
+    "load": "sat",
+    "n_trials": 50,
+    "latency_mean_ms": 93.1448,
+    "unavail_mean_ms": 0.0,
+    "miss_rate_mean": 0.012711,
+    "css_score": 0.0,
+    "rta_predicted_unsafe": true,
+    "sim_observed_unsafe": true
+  },
+  "execution": {
+    "experiment_id": "E12",
+    "strategy": "versioned",
+    "workload": "http",
+    "n_trials": 5,
+    "update_latency_mean_ms": 3046.7999999877065,
+    "update_latency_std_ms": 21.924871733751853,
+    "update_latency_ci95": [
+      3027.5820025786106,
+      3066.0179973968025
+    ],
+    "update_latency_p95_ms": 3077.999999979511,
+    "downtime_mean_ms": 0.0,
+    "downtime_std_ms": 0.0,
+    "downtime_ci95": [
+      0.0,
+      0.0
+    ],
+    "recovery_time_mean_ms": 6.399999978020787,
+    "cpu_utilization_mean": 7.707689860187348,
+    "memory_usage_mean_mb": 19.26281389374408,
+    "response_latency_mean_ms": 16.2329757636653,
+    "response_latency_p95_ms": 31.600000034086406,
+    "throughput_mean": 61.27050355858696,
+    "throughput_degradation": 0.009278059211803469,
+    "context_switches_mean": 1744.4,
+    "aborted_rate": 0.0,
+    "timeout_rate": 0.0,
+    "error_rate": 1.0,
+    "drop_rate": 0.0
+  },
+  "divergence": {
+    "metrics": [
+      {
+        "sim_field": "miss_rate_mean",
+        "exec_field": "timeout_rate",
+        "sim_value": 0.012711,
+        "exec_value": 0.0,
+        "deviation": 1.0,
+        "clamped": 1.0,
+        "note": "deadline misses \u2194 timeouts"
+      },
+      {
+        "sim_field": "update_aborted_rate",
+        "exec_field": "aborted_rate",
+        "sim_value": 0.22,
+        "exec_value": 0.0,
+        "deviation": 1.0,
+        "clamped": 1.0,
+        "note": "update abort rate agreement"
+      },
+      {
+        "sim_field": "latency_mean",
+        "exec_field": "update_latency_mean_ms",
+        "sim_value": 93.144817,
+        "exec_value": 3046.8,
+        "deviation": 31.710355,
+        "clamped": 1.0,
+        "note": "same semantic meaning"
+      },
+      {
+        "sim_field": "preemption_count",
+        "exec_field": "context_switches_mean",
+        "sim_value": 49.48,
+        "exec_value": 1744.4,
+        "deviation": 34.254648,
+        "clamped": 1.0,
+        "note": "approximate correspondence"
+      },
+      {
+        "sim_field": "unavail_mean",
+        "exec_field": "downtime_mean_ms",
+        "sim_value": 0.0,
+        "exec_value": 0.0,
+        "deviation": 0.0,
+        "clamped": 0.0,
+        "note": "direct comparison"
+      }
+    ],
+    "fidelity": 0.2,
+    "schedulability_error": true
+  }
+}

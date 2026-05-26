@@ -1,0 +1,159 @@
+[
+  {
+    "timestamp_ms": 0.0,
+    "event_type": "trial_start",
+    "component": "orchestrator",
+    "metadata": {
+      "trial": 2,
+      "seed": 2
+    }
+  },
+  {
+    "timestamp_ms": 15.0,
+    "event_type": "process_launched",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26412,
+      "cmd": [
+        "C:\\Users\\timad\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "systems/baseline/app.py"
+      ]
+    }
+  },
+  {
+    "timestamp_ms": 531.0,
+    "event_type": "process_ready",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26412
+    }
+  },
+  {
+    "timestamp_ms": 562.0,
+    "event_type": "warmup_start",
+    "component": "orchestrator",
+    "metadata": {
+      "warmup_sec": 3
+    }
+  },
+  {
+    "timestamp_ms": 3578.0,
+    "event_type": "warmup_done",
+    "component": "orchestrator",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 3578.0,
+    "event_type": "workload_start",
+    "component": "orchestrator",
+    "metadata": {
+      "type": "http"
+    }
+  },
+  {
+    "timestamp_ms": 8594.0,
+    "event_type": "update_trigger",
+    "component": "orchestrator",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 8594.0,
+    "event_type": "update_trigger",
+    "component": "updater",
+    "metadata": {
+      "strategy": "versioned"
+    }
+  },
+  {
+    "timestamp_ms": 8594.0,
+    "event_type": "process_launched",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26252,
+      "cmd": [
+        "C:\\Users\\timad\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "systems/updated/app.py"
+      ]
+    }
+  },
+  {
+    "timestamp_ms": 8594.0,
+    "event_type": "process_ready",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26252
+    }
+  },
+  {
+    "timestamp_ms": 8594.0,
+    "event_type": "shadow_started",
+    "component": "updater",
+    "metadata": {
+      "shadow_pid": 26252
+    }
+  },
+  {
+    "timestamp_ms": 9609.0,
+    "event_type": "shadow_validation_ok",
+    "component": "updater",
+    "metadata": {
+      "period": 0
+    }
+  },
+  {
+    "timestamp_ms": 10609.0,
+    "event_type": "shadow_validation_ok",
+    "component": "updater",
+    "metadata": {
+      "period": 1
+    }
+  },
+  {
+    "timestamp_ms": 11609.0,
+    "event_type": "shadow_validation_ok",
+    "component": "updater",
+    "metadata": {
+      "period": 2
+    }
+  },
+  {
+    "timestamp_ms": 11625.0,
+    "event_type": "process_stopped",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26412
+    }
+  },
+  {
+    "timestamp_ms": 11625.0,
+    "event_type": "patch_applied",
+    "component": "updater",
+    "metadata": {
+      "strategy": "versioned"
+    }
+  },
+  {
+    "timestamp_ms": 11625.0,
+    "event_type": "resumed",
+    "component": "updater",
+    "metadata": {
+      "new_pid": 26252
+    }
+  },
+  {
+    "timestamp_ms": 33703.0,
+    "event_type": "process_stopped",
+    "component": "launcher",
+    "metadata": {
+      "pid": 26252
+    }
+  },
+  {
+    "timestamp_ms": 33703.0,
+    "event_type": "trial_end",
+    "component": "orchestrator",
+    "metadata": {
+      "trial": 2
+    }
+  }
+]

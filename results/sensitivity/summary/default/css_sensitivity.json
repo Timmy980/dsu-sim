@@ -1,0 +1,3922 @@
+{
+  "default": [
+    {
+      "experiment_id": "S01",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.1599
+    },
+    {
+      "experiment_id": "S02",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1869
+    },
+    {
+      "experiment_id": "S03",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.6833
+    },
+    {
+      "experiment_id": "T001",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T002",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T003",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T004",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T005",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2065
+    },
+    {
+      "experiment_id": "T006",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1549
+    },
+    {
+      "experiment_id": "T007",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T008",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T009",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2168
+    },
+    {
+      "experiment_id": "T010",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2316
+    },
+    {
+      "experiment_id": "T011",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2515
+    },
+    {
+      "experiment_id": "T012",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1832
+    },
+    {
+      "experiment_id": "T013",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T014",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T015",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2253
+    },
+    {
+      "experiment_id": "T016",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2295
+    },
+    {
+      "experiment_id": "T017",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2104
+    },
+    {
+      "experiment_id": "T018",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2122
+    },
+    {
+      "experiment_id": "T019",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1677
+    },
+    {
+      "experiment_id": "T020",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2327
+    },
+    {
+      "experiment_id": "T021",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2738
+    },
+    {
+      "experiment_id": "T022",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2657
+    },
+    {
+      "experiment_id": "T023",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2536
+    },
+    {
+      "experiment_id": "T024",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1913
+    },
+    {
+      "experiment_id": "T025",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1815
+    },
+    {
+      "experiment_id": "T026",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1903
+    },
+    {
+      "experiment_id": "T027",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2572
+    },
+    {
+      "experiment_id": "T028",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2346
+    },
+    {
+      "experiment_id": "T029",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1958
+    },
+    {
+      "experiment_id": "T030",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1704
+    },
+    {
+      "experiment_id": "T031",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1732
+    },
+    {
+      "experiment_id": "T032",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1745
+    },
+    {
+      "experiment_id": "T033",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2043
+    },
+    {
+      "experiment_id": "T034",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2204
+    },
+    {
+      "experiment_id": "T035",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2191
+    },
+    {
+      "experiment_id": "T036",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.206
+    },
+    {
+      "experiment_id": "T037",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2022
+    },
+    {
+      "experiment_id": "T038",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2164
+    },
+    {
+      "experiment_id": "T039",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2748
+    },
+    {
+      "experiment_id": "T040",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2963
+    },
+    {
+      "experiment_id": "T041",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T042",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T043",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T044",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T045",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.167
+    },
+    {
+      "experiment_id": "T046",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1542
+    },
+    {
+      "experiment_id": "T047",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T048",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T049",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.18
+    },
+    {
+      "experiment_id": "T050",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1712
+    },
+    {
+      "experiment_id": "T051",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1665
+    },
+    {
+      "experiment_id": "T052",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1656
+    },
+    {
+      "experiment_id": "T053",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T054",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T055",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1798
+    },
+    {
+      "experiment_id": "T056",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1749
+    },
+    {
+      "experiment_id": "T057",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1734
+    },
+    {
+      "experiment_id": "T058",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1715
+    },
+    {
+      "experiment_id": "T059",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1617
+    },
+    {
+      "experiment_id": "T060",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.203
+    },
+    {
+      "experiment_id": "T061",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1826
+    },
+    {
+      "experiment_id": "T062",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.179
+    },
+    {
+      "experiment_id": "T063",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1727
+    },
+    {
+      "experiment_id": "T064",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1686
+    },
+    {
+      "experiment_id": "T065",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1728
+    },
+    {
+      "experiment_id": "T066",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1718
+    },
+    {
+      "experiment_id": "T067",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.178
+    },
+    {
+      "experiment_id": "T068",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1739
+    },
+    {
+      "experiment_id": "T069",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.172
+    },
+    {
+      "experiment_id": "T070",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1635
+    },
+    {
+      "experiment_id": "T071",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1676
+    },
+    {
+      "experiment_id": "T072",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1666
+    },
+    {
+      "experiment_id": "T073",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1729
+    },
+    {
+      "experiment_id": "T074",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1716
+    },
+    {
+      "experiment_id": "T075",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1755
+    },
+    {
+      "experiment_id": "T076",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1702
+    },
+    {
+      "experiment_id": "T077",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.175
+    },
+    {
+      "experiment_id": "T078",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1803
+    },
+    {
+      "experiment_id": "T079",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1756
+    },
+    {
+      "experiment_id": "T080",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1757
+    },
+    {
+      "experiment_id": "T081",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T082",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T083",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T084",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T085",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T086",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T087",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T088",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T089",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0087
+    },
+    {
+      "experiment_id": "T090",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0124
+    },
+    {
+      "experiment_id": "T091",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0218
+    },
+    {
+      "experiment_id": "T092",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0878
+    },
+    {
+      "experiment_id": "T093",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0528
+    },
+    {
+      "experiment_id": "T094",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0584
+    },
+    {
+      "experiment_id": "T095",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0702
+    },
+    {
+      "experiment_id": "T096",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.111
+    },
+    {
+      "experiment_id": "T097",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0093
+    },
+    {
+      "experiment_id": "T098",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0136
+    },
+    {
+      "experiment_id": "T099",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0249
+    },
+    {
+      "experiment_id": "T100",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.15
+    },
+    {
+      "experiment_id": "T101",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0108
+    },
+    {
+      "experiment_id": "T102",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0153
+    },
+    {
+      "experiment_id": "T103",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0263
+    },
+    {
+      "experiment_id": "T104",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0925
+    },
+    {
+      "experiment_id": "T105",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0153
+    },
+    {
+      "experiment_id": "T106",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0207
+    },
+    {
+      "experiment_id": "T107",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0322
+    },
+    {
+      "experiment_id": "T108",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0724
+    },
+    {
+      "experiment_id": "T109",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0091
+    },
+    {
+      "experiment_id": "T110",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0133
+    },
+    {
+      "experiment_id": "T111",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0243
+    },
+    {
+      "experiment_id": "T112",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1434
+    },
+    {
+      "experiment_id": "T113",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0107
+    },
+    {
+      "experiment_id": "T114",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0151
+    },
+    {
+      "experiment_id": "T115",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0252
+    },
+    {
+      "experiment_id": "T116",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0771
+    },
+    {
+      "experiment_id": "T117",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0155
+    },
+    {
+      "experiment_id": "T118",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0221
+    },
+    {
+      "experiment_id": "T119",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0383
+    },
+    {
+      "experiment_id": "T120",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1426
+    },
+    {
+      "experiment_id": "T121",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0059
+    },
+    {
+      "experiment_id": "T122",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0048
+    },
+    {
+      "experiment_id": "T123",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0046
+    },
+    {
+      "experiment_id": "T124",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0249
+    },
+    {
+      "experiment_id": "T125",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0081
+    },
+    {
+      "experiment_id": "T126",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0575
+    },
+    {
+      "experiment_id": "T127",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0043
+    },
+    {
+      "experiment_id": "T128",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0038
+    },
+    {
+      "experiment_id": "T129",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0034
+    },
+    {
+      "experiment_id": "T130",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0051
+    },
+    {
+      "experiment_id": "T131",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0542
+    },
+    {
+      "experiment_id": "T132",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.087
+    },
+    {
+      "experiment_id": "T133",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0035
+    },
+    {
+      "experiment_id": "T134",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0044
+    },
+    {
+      "experiment_id": "T135",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0048
+    },
+    {
+      "experiment_id": "T136",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1258
+    },
+    {
+      "experiment_id": "T137",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1157
+    },
+    {
+      "experiment_id": "T138",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0321
+    },
+    {
+      "experiment_id": "T139",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0045
+    },
+    {
+      "experiment_id": "T140",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.005
+    },
+    {
+      "experiment_id": "T141",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.061
+    },
+    {
+      "experiment_id": "T142",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.034
+    },
+    {
+      "experiment_id": "T143",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0596
+    },
+    {
+      "experiment_id": "T144",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0337
+    },
+    {
+      "experiment_id": "T145",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0066
+    },
+    {
+      "experiment_id": "T146",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0037
+    },
+    {
+      "experiment_id": "T147",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0447
+    },
+    {
+      "experiment_id": "T148",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0051
+    },
+    {
+      "experiment_id": "T149",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0473
+    },
+    {
+      "experiment_id": "T150",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0255
+    },
+    {
+      "experiment_id": "T151",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0035
+    },
+    {
+      "experiment_id": "T152",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0037
+    },
+    {
+      "experiment_id": "T153",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0072
+    },
+    {
+      "experiment_id": "T154",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0073
+    },
+    {
+      "experiment_id": "T155",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0056
+    },
+    {
+      "experiment_id": "T156",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0335
+    },
+    {
+      "experiment_id": "T157",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0061
+    },
+    {
+      "experiment_id": "T158",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0046
+    },
+    {
+      "experiment_id": "T159",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.006
+    },
+    {
+      "experiment_id": "T160",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0329
+    }
+  ],
+  "availability": [
+    {
+      "experiment_id": "S01",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.3431
+    },
+    {
+      "experiment_id": "S02",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3615
+    },
+    {
+      "experiment_id": "S03",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.5666
+    },
+    {
+      "experiment_id": "T001",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T002",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T003",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T004",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T005",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.437
+    },
+    {
+      "experiment_id": "T006",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.339
+    },
+    {
+      "experiment_id": "T007",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T008",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T009",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4441
+    },
+    {
+      "experiment_id": "T010",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4874
+    },
+    {
+      "experiment_id": "T011",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.5367
+    },
+    {
+      "experiment_id": "T012",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3874
+    },
+    {
+      "experiment_id": "T013",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T014",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T015",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4631
+    },
+    {
+      "experiment_id": "T016",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4782
+    },
+    {
+      "experiment_id": "T017",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4379
+    },
+    {
+      "experiment_id": "T018",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4443
+    },
+    {
+      "experiment_id": "T019",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3581
+    },
+    {
+      "experiment_id": "T020",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4136
+    },
+    {
+      "experiment_id": "T021",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.5738
+    },
+    {
+      "experiment_id": "T022",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.5534
+    },
+    {
+      "experiment_id": "T023",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.5339
+    },
+    {
+      "experiment_id": "T024",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4017
+    },
+    {
+      "experiment_id": "T025",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3751
+    },
+    {
+      "experiment_id": "T026",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3956
+    },
+    {
+      "experiment_id": "T027",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.5355
+    },
+    {
+      "experiment_id": "T028",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4906
+    },
+    {
+      "experiment_id": "T029",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4076
+    },
+    {
+      "experiment_id": "T030",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.362
+    },
+    {
+      "experiment_id": "T031",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3631
+    },
+    {
+      "experiment_id": "T032",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3672
+    },
+    {
+      "experiment_id": "T033",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4252
+    },
+    {
+      "experiment_id": "T034",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4622
+    },
+    {
+      "experiment_id": "T035",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4547
+    },
+    {
+      "experiment_id": "T036",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4322
+    },
+    {
+      "experiment_id": "T037",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.418
+    },
+    {
+      "experiment_id": "T038",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.4429
+    },
+    {
+      "experiment_id": "T039",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.5449
+    },
+    {
+      "experiment_id": "T040",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.5842
+    },
+    {
+      "experiment_id": "T041",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T042",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T043",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T044",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T045",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3503
+    },
+    {
+      "experiment_id": "T046",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3374
+    },
+    {
+      "experiment_id": "T047",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T048",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T049",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3632
+    },
+    {
+      "experiment_id": "T050",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3544
+    },
+    {
+      "experiment_id": "T051",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3497
+    },
+    {
+      "experiment_id": "T052",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3489
+    },
+    {
+      "experiment_id": "T053",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T054",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3359
+    },
+    {
+      "experiment_id": "T055",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.363
+    },
+    {
+      "experiment_id": "T056",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3581
+    },
+    {
+      "experiment_id": "T057",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3566
+    },
+    {
+      "experiment_id": "T058",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3547
+    },
+    {
+      "experiment_id": "T059",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3449
+    },
+    {
+      "experiment_id": "T060",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3646
+    },
+    {
+      "experiment_id": "T061",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3658
+    },
+    {
+      "experiment_id": "T062",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3622
+    },
+    {
+      "experiment_id": "T063",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3559
+    },
+    {
+      "experiment_id": "T064",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3519
+    },
+    {
+      "experiment_id": "T065",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.356
+    },
+    {
+      "experiment_id": "T066",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.355
+    },
+    {
+      "experiment_id": "T067",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3612
+    },
+    {
+      "experiment_id": "T068",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3571
+    },
+    {
+      "experiment_id": "T069",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3552
+    },
+    {
+      "experiment_id": "T070",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3467
+    },
+    {
+      "experiment_id": "T071",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3508
+    },
+    {
+      "experiment_id": "T072",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3498
+    },
+    {
+      "experiment_id": "T073",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3561
+    },
+    {
+      "experiment_id": "T074",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3548
+    },
+    {
+      "experiment_id": "T075",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3587
+    },
+    {
+      "experiment_id": "T076",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3534
+    },
+    {
+      "experiment_id": "T077",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3582
+    },
+    {
+      "experiment_id": "T078",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3635
+    },
+    {
+      "experiment_id": "T079",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.3588
+    },
+    {
+      "experiment_id": "T080",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.359
+    },
+    {
+      "experiment_id": "T081",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T082",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T083",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T084",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T085",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T086",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T087",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T088",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T089",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0087
+    },
+    {
+      "experiment_id": "T090",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0124
+    },
+    {
+      "experiment_id": "T091",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0218
+    },
+    {
+      "experiment_id": "T092",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0878
+    },
+    {
+      "experiment_id": "T093",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0306
+    },
+    {
+      "experiment_id": "T094",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0362
+    },
+    {
+      "experiment_id": "T095",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.048
+    },
+    {
+      "experiment_id": "T096",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0888
+    },
+    {
+      "experiment_id": "T097",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0093
+    },
+    {
+      "experiment_id": "T098",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0136
+    },
+    {
+      "experiment_id": "T099",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0249
+    },
+    {
+      "experiment_id": "T100",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.15
+    },
+    {
+      "experiment_id": "T101",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0108
+    },
+    {
+      "experiment_id": "T102",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0153
+    },
+    {
+      "experiment_id": "T103",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0263
+    },
+    {
+      "experiment_id": "T104",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0925
+    },
+    {
+      "experiment_id": "T105",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0153
+    },
+    {
+      "experiment_id": "T106",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0207
+    },
+    {
+      "experiment_id": "T107",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0322
+    },
+    {
+      "experiment_id": "T108",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0724
+    },
+    {
+      "experiment_id": "T109",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0091
+    },
+    {
+      "experiment_id": "T110",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0133
+    },
+    {
+      "experiment_id": "T111",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0243
+    },
+    {
+      "experiment_id": "T112",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1434
+    },
+    {
+      "experiment_id": "T113",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0107
+    },
+    {
+      "experiment_id": "T114",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0151
+    },
+    {
+      "experiment_id": "T115",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0252
+    },
+    {
+      "experiment_id": "T116",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0771
+    },
+    {
+      "experiment_id": "T117",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0155
+    },
+    {
+      "experiment_id": "T118",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0221
+    },
+    {
+      "experiment_id": "T119",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0383
+    },
+    {
+      "experiment_id": "T120",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1426
+    },
+    {
+      "experiment_id": "T121",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0059
+    },
+    {
+      "experiment_id": "T122",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0048
+    },
+    {
+      "experiment_id": "T123",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0046
+    },
+    {
+      "experiment_id": "T124",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0249
+    },
+    {
+      "experiment_id": "T125",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0081
+    },
+    {
+      "experiment_id": "T126",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0575
+    },
+    {
+      "experiment_id": "T127",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0043
+    },
+    {
+      "experiment_id": "T128",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0038
+    },
+    {
+      "experiment_id": "T129",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0034
+    },
+    {
+      "experiment_id": "T130",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0051
+    },
+    {
+      "experiment_id": "T131",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0542
+    },
+    {
+      "experiment_id": "T132",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0497
+    },
+    {
+      "experiment_id": "T133",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0035
+    },
+    {
+      "experiment_id": "T134",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0044
+    },
+    {
+      "experiment_id": "T135",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0048
+    },
+    {
+      "experiment_id": "T136",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1258
+    },
+    {
+      "experiment_id": "T137",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0812
+    },
+    {
+      "experiment_id": "T138",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0321
+    },
+    {
+      "experiment_id": "T139",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0045
+    },
+    {
+      "experiment_id": "T140",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.005
+    },
+    {
+      "experiment_id": "T141",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0277
+    },
+    {
+      "experiment_id": "T142",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.034
+    },
+    {
+      "experiment_id": "T143",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0596
+    },
+    {
+      "experiment_id": "T144",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0337
+    },
+    {
+      "experiment_id": "T145",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0066
+    },
+    {
+      "experiment_id": "T146",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0037
+    },
+    {
+      "experiment_id": "T147",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0447
+    },
+    {
+      "experiment_id": "T148",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0051
+    },
+    {
+      "experiment_id": "T149",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0473
+    },
+    {
+      "experiment_id": "T150",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0255
+    },
+    {
+      "experiment_id": "T151",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0035
+    },
+    {
+      "experiment_id": "T152",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0037
+    },
+    {
+      "experiment_id": "T153",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0072
+    },
+    {
+      "experiment_id": "T154",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0073
+    },
+    {
+      "experiment_id": "T155",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0056
+    },
+    {
+      "experiment_id": "T156",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0335
+    },
+    {
+      "experiment_id": "T157",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0061
+    },
+    {
+      "experiment_id": "T158",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0046
+    },
+    {
+      "experiment_id": "T159",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.006
+    },
+    {
+      "experiment_id": "T160",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0329
+    }
+  ],
+  "predictability": [
+    {
+      "experiment_id": "S01",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.1132
+    },
+    {
+      "experiment_id": "S02",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1596
+    },
+    {
+      "experiment_id": "S03",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.4836
+    },
+    {
+      "experiment_id": "T001",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T002",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T003",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T004",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T005",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1584
+    },
+    {
+      "experiment_id": "T006",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0966
+    },
+    {
+      "experiment_id": "T007",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T008",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T009",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1956
+    },
+    {
+      "experiment_id": "T010",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1834
+    },
+    {
+      "experiment_id": "T011",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1842
+    },
+    {
+      "experiment_id": "T012",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.141
+    },
+    {
+      "experiment_id": "T013",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T014",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T015",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2002
+    },
+    {
+      "experiment_id": "T016",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.191
+    },
+    {
+      "experiment_id": "T017",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.176
+    },
+    {
+      "experiment_id": "T018",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1726
+    },
+    {
+      "experiment_id": "T019",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1222
+    },
+    {
+      "experiment_id": "T020",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2064
+    },
+    {
+      "experiment_id": "T021",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2215
+    },
+    {
+      "experiment_id": "T022",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2219
+    },
+    {
+      "experiment_id": "T023",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2001
+    },
+    {
+      "experiment_id": "T024",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1531
+    },
+    {
+      "experiment_id": "T025",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1572
+    },
+    {
+      "experiment_id": "T026",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1602
+    },
+    {
+      "experiment_id": "T027",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.215
+    },
+    {
+      "experiment_id": "T028",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1918
+    },
+    {
+      "experiment_id": "T029",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.164
+    },
+    {
+      "experiment_id": "T030",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1281
+    },
+    {
+      "experiment_id": "T031",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1398
+    },
+    {
+      "experiment_id": "T032",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.138
+    },
+    {
+      "experiment_id": "T033",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1711
+    },
+    {
+      "experiment_id": "T034",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1777
+    },
+    {
+      "experiment_id": "T035",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1862
+    },
+    {
+      "experiment_id": "T036",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1656
+    },
+    {
+      "experiment_id": "T037",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1749
+    },
+    {
+      "experiment_id": "T038",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.196
+    },
+    {
+      "experiment_id": "T039",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2842
+    },
+    {
+      "experiment_id": "T040",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.313
+    },
+    {
+      "experiment_id": "T041",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T042",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T043",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T044",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T045",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1347
+    },
+    {
+      "experiment_id": "T046",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0962
+    },
+    {
+      "experiment_id": "T047",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T048",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T049",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1735
+    },
+    {
+      "experiment_id": "T050",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1471
+    },
+    {
+      "experiment_id": "T051",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1332
+    },
+    {
+      "experiment_id": "T052",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1305
+    },
+    {
+      "experiment_id": "T053",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T054",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0916
+    },
+    {
+      "experiment_id": "T055",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1729
+    },
+    {
+      "experiment_id": "T056",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1583
+    },
+    {
+      "experiment_id": "T057",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1538
+    },
+    {
+      "experiment_id": "T058",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1481
+    },
+    {
+      "experiment_id": "T059",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1186
+    },
+    {
+      "experiment_id": "T060",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.156
+    },
+    {
+      "experiment_id": "T061",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1814
+    },
+    {
+      "experiment_id": "T062",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1707
+    },
+    {
+      "experiment_id": "T063",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1516
+    },
+    {
+      "experiment_id": "T064",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1395
+    },
+    {
+      "experiment_id": "T065",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.152
+    },
+    {
+      "experiment_id": "T066",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1491
+    },
+    {
+      "experiment_id": "T067",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1675
+    },
+    {
+      "experiment_id": "T068",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1554
+    },
+    {
+      "experiment_id": "T069",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1497
+    },
+    {
+      "experiment_id": "T070",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.124
+    },
+    {
+      "experiment_id": "T071",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1365
+    },
+    {
+      "experiment_id": "T072",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1333
+    },
+    {
+      "experiment_id": "T073",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1523
+    },
+    {
+      "experiment_id": "T074",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1484
+    },
+    {
+      "experiment_id": "T075",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.16
+    },
+    {
+      "experiment_id": "T076",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1441
+    },
+    {
+      "experiment_id": "T077",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1586
+    },
+    {
+      "experiment_id": "T078",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1744
+    },
+    {
+      "experiment_id": "T079",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1604
+    },
+    {
+      "experiment_id": "T080",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1608
+    },
+    {
+      "experiment_id": "T081",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T082",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T083",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T084",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T085",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T086",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T087",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T088",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T089",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0261
+    },
+    {
+      "experiment_id": "T090",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0372
+    },
+    {
+      "experiment_id": "T091",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0653
+    },
+    {
+      "experiment_id": "T092",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.2633
+    },
+    {
+      "experiment_id": "T093",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0696
+    },
+    {
+      "experiment_id": "T094",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0865
+    },
+    {
+      "experiment_id": "T095",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1219
+    },
+    {
+      "experiment_id": "T096",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.2444
+    },
+    {
+      "experiment_id": "T097",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.028
+    },
+    {
+      "experiment_id": "T098",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0408
+    },
+    {
+      "experiment_id": "T099",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0747
+    },
+    {
+      "experiment_id": "T100",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.45
+    },
+    {
+      "experiment_id": "T101",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0324
+    },
+    {
+      "experiment_id": "T102",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0459
+    },
+    {
+      "experiment_id": "T103",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0788
+    },
+    {
+      "experiment_id": "T104",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.2775
+    },
+    {
+      "experiment_id": "T105",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0458
+    },
+    {
+      "experiment_id": "T106",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0622
+    },
+    {
+      "experiment_id": "T107",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0967
+    },
+    {
+      "experiment_id": "T108",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.2171
+    },
+    {
+      "experiment_id": "T109",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0274
+    },
+    {
+      "experiment_id": "T110",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0398
+    },
+    {
+      "experiment_id": "T111",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0728
+    },
+    {
+      "experiment_id": "T112",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.4301
+    },
+    {
+      "experiment_id": "T113",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0322
+    },
+    {
+      "experiment_id": "T114",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0452
+    },
+    {
+      "experiment_id": "T115",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0756
+    },
+    {
+      "experiment_id": "T116",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.2312
+    },
+    {
+      "experiment_id": "T117",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0466
+    },
+    {
+      "experiment_id": "T118",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0663
+    },
+    {
+      "experiment_id": "T119",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1148
+    },
+    {
+      "experiment_id": "T120",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.4277
+    },
+    {
+      "experiment_id": "T121",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0178
+    },
+    {
+      "experiment_id": "T122",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0143
+    },
+    {
+      "experiment_id": "T123",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0139
+    },
+    {
+      "experiment_id": "T124",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0348
+    },
+    {
+      "experiment_id": "T125",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0243
+    },
+    {
+      "experiment_id": "T126",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0926
+    },
+    {
+      "experiment_id": "T127",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0128
+    },
+    {
+      "experiment_id": "T128",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0114
+    },
+    {
+      "experiment_id": "T129",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0102
+    },
+    {
+      "experiment_id": "T130",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0153
+    },
+    {
+      "experiment_id": "T131",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0827
+    },
+    {
+      "experiment_id": "T132",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0719
+    },
+    {
+      "experiment_id": "T133",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0104
+    },
+    {
+      "experiment_id": "T134",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0133
+    },
+    {
+      "experiment_id": "T135",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0143
+    },
+    {
+      "experiment_id": "T136",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1774
+    },
+    {
+      "experiment_id": "T137",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1291
+    },
+    {
+      "experiment_id": "T138",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0564
+    },
+    {
+      "experiment_id": "T139",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0136
+    },
+    {
+      "experiment_id": "T140",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0151
+    },
+    {
+      "experiment_id": "T141",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.05
+    },
+    {
+      "experiment_id": "T142",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0621
+    },
+    {
+      "experiment_id": "T143",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0988
+    },
+    {
+      "experiment_id": "T144",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0612
+    },
+    {
+      "experiment_id": "T145",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0199
+    },
+    {
+      "experiment_id": "T146",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0112
+    },
+    {
+      "experiment_id": "T147",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0542
+    },
+    {
+      "experiment_id": "T148",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0153
+    },
+    {
+      "experiment_id": "T149",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.062
+    },
+    {
+      "experiment_id": "T150",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0366
+    },
+    {
+      "experiment_id": "T151",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0104
+    },
+    {
+      "experiment_id": "T152",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.011
+    },
+    {
+      "experiment_id": "T153",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0215
+    },
+    {
+      "experiment_id": "T154",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0218
+    },
+    {
+      "experiment_id": "T155",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0167
+    },
+    {
+      "experiment_id": "T156",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0604
+    },
+    {
+      "experiment_id": "T157",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0184
+    },
+    {
+      "experiment_id": "T158",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0137
+    },
+    {
+      "experiment_id": "T159",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.018
+    },
+    {
+      "experiment_id": "T160",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0587
+    }
+  ],
+  "equal": [
+    {
+      "experiment_id": "S01",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.1647
+    },
+    {
+      "experiment_id": "S02",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1929
+    },
+    {
+      "experiment_id": "S03",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.4538
+    },
+    {
+      "experiment_id": "T001",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T002",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T003",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T004",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T005",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2161
+    },
+    {
+      "experiment_id": "T006",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1559
+    },
+    {
+      "experiment_id": "T007",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T008",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T009",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.235
+    },
+    {
+      "experiment_id": "T010",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.244
+    },
+    {
+      "experiment_id": "T011",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2608
+    },
+    {
+      "experiment_id": "T012",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1918
+    },
+    {
+      "experiment_id": "T013",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T014",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T015",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2433
+    },
+    {
+      "experiment_id": "T016",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2443
+    },
+    {
+      "experiment_id": "T017",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2242
+    },
+    {
+      "experiment_id": "T018",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2248
+    },
+    {
+      "experiment_id": "T019",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1737
+    },
+    {
+      "experiment_id": "T020",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2332
+    },
+    {
+      "experiment_id": "T021",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2897
+    },
+    {
+      "experiment_id": "T022",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2831
+    },
+    {
+      "experiment_id": "T023",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2669
+    },
+    {
+      "experiment_id": "T024",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2019
+    },
+    {
+      "experiment_id": "T025",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1949
+    },
+    {
+      "experiment_id": "T026",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.203
+    },
+    {
+      "experiment_id": "T027",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2741
+    },
+    {
+      "experiment_id": "T028",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2487
+    },
+    {
+      "experiment_id": "T029",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2087
+    },
+    {
+      "experiment_id": "T030",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1776
+    },
+    {
+      "experiment_id": "T031",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1832
+    },
+    {
+      "experiment_id": "T032",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.1838
+    },
+    {
+      "experiment_id": "T033",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2178
+    },
+    {
+      "experiment_id": "T034",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.233
+    },
+    {
+      "experiment_id": "T035",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2343
+    },
+    {
+      "experiment_id": "T036",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2177
+    },
+    {
+      "experiment_id": "T037",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2171
+    },
+    {
+      "experiment_id": "T038",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.2347
+    },
+    {
+      "experiment_id": "T039",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3079
+    },
+    {
+      "experiment_id": "T040",
+      "strategy": "restart",
+      "load": "high",
+      "css_score": 0.3339
+    },
+    {
+      "experiment_id": "T041",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T042",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T043",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T044",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T045",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1766
+    },
+    {
+      "experiment_id": "T046",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1552
+    },
+    {
+      "experiment_id": "T047",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T048",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T049",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1982
+    },
+    {
+      "experiment_id": "T050",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1835
+    },
+    {
+      "experiment_id": "T051",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1758
+    },
+    {
+      "experiment_id": "T052",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1743
+    },
+    {
+      "experiment_id": "T053",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T054",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1527
+    },
+    {
+      "experiment_id": "T055",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1978
+    },
+    {
+      "experiment_id": "T056",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1897
+    },
+    {
+      "experiment_id": "T057",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1872
+    },
+    {
+      "experiment_id": "T058",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1841
+    },
+    {
+      "experiment_id": "T059",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1677
+    },
+    {
+      "experiment_id": "T060",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1944
+    },
+    {
+      "experiment_id": "T061",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.2026
+    },
+    {
+      "experiment_id": "T062",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1966
+    },
+    {
+      "experiment_id": "T063",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.186
+    },
+    {
+      "experiment_id": "T064",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1793
+    },
+    {
+      "experiment_id": "T065",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1862
+    },
+    {
+      "experiment_id": "T066",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1846
+    },
+    {
+      "experiment_id": "T067",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1948
+    },
+    {
+      "experiment_id": "T068",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1881
+    },
+    {
+      "experiment_id": "T069",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1849
+    },
+    {
+      "experiment_id": "T070",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1706
+    },
+    {
+      "experiment_id": "T071",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1776
+    },
+    {
+      "experiment_id": "T072",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1758
+    },
+    {
+      "experiment_id": "T073",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1864
+    },
+    {
+      "experiment_id": "T074",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1842
+    },
+    {
+      "experiment_id": "T075",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1907
+    },
+    {
+      "experiment_id": "T076",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1818
+    },
+    {
+      "experiment_id": "T077",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1899
+    },
+    {
+      "experiment_id": "T078",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1986
+    },
+    {
+      "experiment_id": "T079",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1909
+    },
+    {
+      "experiment_id": "T080",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1911
+    },
+    {
+      "experiment_id": "T081",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T082",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T083",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T084",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T085",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T086",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T087",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T088",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "T089",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0145
+    },
+    {
+      "experiment_id": "T090",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0207
+    },
+    {
+      "experiment_id": "T091",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0363
+    },
+    {
+      "experiment_id": "T092",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1463
+    },
+    {
+      "experiment_id": "T093",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0448
+    },
+    {
+      "experiment_id": "T094",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0542
+    },
+    {
+      "experiment_id": "T095",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0739
+    },
+    {
+      "experiment_id": "T096",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1419
+    },
+    {
+      "experiment_id": "T097",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0156
+    },
+    {
+      "experiment_id": "T098",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0226
+    },
+    {
+      "experiment_id": "T099",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0415
+    },
+    {
+      "experiment_id": "T100",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.25
+    },
+    {
+      "experiment_id": "T101",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.018
+    },
+    {
+      "experiment_id": "T102",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0255
+    },
+    {
+      "experiment_id": "T103",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0438
+    },
+    {
+      "experiment_id": "T104",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1541
+    },
+    {
+      "experiment_id": "T105",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0255
+    },
+    {
+      "experiment_id": "T106",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0345
+    },
+    {
+      "experiment_id": "T107",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0537
+    },
+    {
+      "experiment_id": "T108",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1206
+    },
+    {
+      "experiment_id": "T109",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0152
+    },
+    {
+      "experiment_id": "T110",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0221
+    },
+    {
+      "experiment_id": "T111",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0405
+    },
+    {
+      "experiment_id": "T112",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.2389
+    },
+    {
+      "experiment_id": "T113",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0179
+    },
+    {
+      "experiment_id": "T114",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0251
+    },
+    {
+      "experiment_id": "T115",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.042
+    },
+    {
+      "experiment_id": "T116",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.1284
+    },
+    {
+      "experiment_id": "T117",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0259
+    },
+    {
+      "experiment_id": "T118",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0368
+    },
+    {
+      "experiment_id": "T119",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.0638
+    },
+    {
+      "experiment_id": "T120",
+      "strategy": "livepatch",
+      "load": "high",
+      "css_score": 0.2376
+    },
+    {
+      "experiment_id": "T121",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0099
+    },
+    {
+      "experiment_id": "T122",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.008
+    },
+    {
+      "experiment_id": "T123",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0077
+    },
+    {
+      "experiment_id": "T124",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0582
+    },
+    {
+      "experiment_id": "T125",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0135
+    },
+    {
+      "experiment_id": "T126",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1292
+    },
+    {
+      "experiment_id": "T127",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0071
+    },
+    {
+      "experiment_id": "T128",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0063
+    },
+    {
+      "experiment_id": "T129",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0057
+    },
+    {
+      "experiment_id": "T130",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0085
+    },
+    {
+      "experiment_id": "T131",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1237
+    },
+    {
+      "experiment_id": "T132",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0892
+    },
+    {
+      "experiment_id": "T133",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0058
+    },
+    {
+      "experiment_id": "T134",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0074
+    },
+    {
+      "experiment_id": "T135",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.008
+    },
+    {
+      "experiment_id": "T136",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.293
+    },
+    {
+      "experiment_id": "T137",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1591
+    },
+    {
+      "experiment_id": "T138",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0702
+    },
+    {
+      "experiment_id": "T139",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0076
+    },
+    {
+      "experiment_id": "T140",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0084
+    },
+    {
+      "experiment_id": "T141",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.037
+    },
+    {
+      "experiment_id": "T142",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0734
+    },
+    {
+      "experiment_id": "T143",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1327
+    },
+    {
+      "experiment_id": "T144",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0729
+    },
+    {
+      "experiment_id": "T145",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.011
+    },
+    {
+      "experiment_id": "T146",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0062
+    },
+    {
+      "experiment_id": "T147",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1079
+    },
+    {
+      "experiment_id": "T148",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0085
+    },
+    {
+      "experiment_id": "T149",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.1122
+    },
+    {
+      "experiment_id": "T150",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0592
+    },
+    {
+      "experiment_id": "T151",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0058
+    },
+    {
+      "experiment_id": "T152",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0061
+    },
+    {
+      "experiment_id": "T153",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.012
+    },
+    {
+      "experiment_id": "T154",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0121
+    },
+    {
+      "experiment_id": "T155",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0093
+    },
+    {
+      "experiment_id": "T156",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0725
+    },
+    {
+      "experiment_id": "T157",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0102
+    },
+    {
+      "experiment_id": "T158",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0076
+    },
+    {
+      "experiment_id": "T159",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.01
+    },
+    {
+      "experiment_id": "T160",
+      "strategy": "versioned",
+      "load": "high",
+      "css_score": 0.0715
+    }
+  ]
+}

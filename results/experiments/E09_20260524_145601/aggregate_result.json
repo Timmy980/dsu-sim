@@ -1,0 +1,31 @@
+{
+  "experiment_id": "E09",
+  "strategy": "livepatch",
+  "load": "sat",
+  "n_trials": 50,
+  "latency_mean_ms": 3.4895,
+  "latency_std_ms": 3.9964,
+  "latency_ci95": [
+    2.3817,
+    4.5972
+  ],
+  "latency_p5_ms": 0.5,
+  "latency_p95_ms": 9.776,
+  "unavail_mean_ms": 0.0,
+  "unavail_ci95": [
+    0.0,
+    0.0
+  ],
+  "miss_rate_mean": 0.016872,
+  "miss_rate_ci95": [
+    0.012019,
+    0.021725
+  ],
+  "css_score": 0.6033,
+  "rta_predicted_unsafe": true,
+  "sim_observed_unsafe": true,
+  "update_aborted_rate": 0.0,
+  "control_violation_rate": 0.0,
+  "monitor_coverage_deadline": 0.9697,
+  "monitor_coverage_cv": 1.0
+}

@@ -1,0 +1,31 @@
+{
+  "experiment_id": "E12",
+  "strategy": "versioned",
+  "load": "sat",
+  "n_trials": 50,
+  "latency_mean_ms": 93.1448,
+  "latency_std_ms": 17.4815,
+  "latency_ci95": [
+    88.2992,
+    97.9904
+  ],
+  "latency_p5_ms": 45.6684,
+  "latency_p95_ms": 109.6324,
+  "unavail_mean_ms": 0.0,
+  "unavail_ci95": [
+    0.0,
+    0.0
+  ],
+  "miss_rate_mean": 0.012711,
+  "miss_rate_ci95": [
+    0.007243,
+    0.018179
+  ],
+  "css_score": 0.4901,
+  "rta_predicted_unsafe": true,
+  "sim_observed_unsafe": true,
+  "update_aborted_rate": 0.22,
+  "control_violation_rate": 0.0,
+  "monitor_coverage_deadline": 0.9474,
+  "monitor_coverage_cv": 1.0
+}

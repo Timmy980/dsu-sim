@@ -1,0 +1,31 @@
+{
+  "experiment_id": "T154",
+  "strategy": "versioned",
+  "load": "high",
+  "n_trials": 20,
+  "latency_mean_ms": 90.1993,
+  "latency_std_ms": 6.7296,
+  "latency_ci95": [
+    87.2499,
+    93.1486
+  ],
+  "latency_p5_ms": 80.6608,
+  "latency_p95_ms": 100.215,
+  "unavail_mean_ms": 0.0,
+  "unavail_ci95": [
+    0.0,
+    0.0
+  ],
+  "miss_rate_mean": 0.0,
+  "miss_rate_ci95": [
+    0.0,
+    0.0
+  ],
+  "css_score": 0.0073,
+  "rta_predicted_unsafe": true,
+  "sim_observed_unsafe": false,
+  "update_aborted_rate": 0.0,
+  "control_violation_rate": 0.0,
+  "monitor_coverage_deadline": 1.0,
+  "monitor_coverage_cv": 1.0
+}

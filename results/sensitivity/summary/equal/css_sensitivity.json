@@ -1,0 +1,82 @@
+{
+  "default": [
+    {
+      "experiment_id": "S10",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "S11",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.095
+    },
+    {
+      "experiment_id": "S12",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.65
+    }
+  ],
+  "availability": [
+    {
+      "experiment_id": "S10",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "S11",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.0863
+    },
+    {
+      "experiment_id": "S12",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.35
+    }
+  ],
+  "predictability": [
+    {
+      "experiment_id": "S10",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "S11",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.2502
+    },
+    {
+      "experiment_id": "S12",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.75
+    }
+  ],
+  "equal": [
+    {
+      "experiment_id": "S10",
+      "strategy": "quiescence",
+      "load": "normal",
+      "css_score": 0.0
+    },
+    {
+      "experiment_id": "S11",
+      "strategy": "quiescence",
+      "load": "high",
+      "css_score": 0.1414
+    },
+    {
+      "experiment_id": "S12",
+      "strategy": "quiescence",
+      "load": "sat",
+      "css_score": 0.5
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "experiment_id": "E05",
+  "strategy": "quiescence",
+  "workload": "http",
+  "n_trials": 5,
+  "update_latency_mean_ms": 3052.8,
+  "update_latency_std_ms": 8.4083,
+  "update_latency_ci95": [
+    3045.4298,
+    3060.1702
+  ],
+  "update_latency_p95_ms": 3062.0,
+  "downtime_mean_ms": 518.8,
+  "downtime_std_ms": 6.8337,
+  "downtime_ci95": [
+    512.81,
+    524.79
+  ],
+  "recovery_time_mean_ms": 0.0,
+  "cpu_utilization_mean": 9.2451,
+  "memory_usage_mean_mb": 19.2402,
+  "response_latency_mean_ms": 20.4141,
+  "response_latency_p95_ms": 37.6,
+  "throughput_mean": 71.8326,
+  "throughput_degradation": 0.0124,
+  "context_switches_mean": 2118.2,
+  "aborted_rate": 0.0,
+  "timeout_rate": 0.0,
+  "error_rate": 1.2,
+  "drop_rate": 0.0
+}

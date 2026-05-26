@@ -1,0 +1,52 @@
+{
+  "experiment_id": "S09",
+  "strategy": "quiescence",
+  "load": "sat",
+  "schedulable": false,
+  "utilisation": 1.546,
+  "tasks": [
+    {
+      "name": "Control-A",
+      "wcrt": 17.0,
+      "deadline": 20.0,
+      "schedulable": true
+    },
+    {
+      "name": "Control-B",
+      "wcrt": 46.4,
+      "deadline": 40.0,
+      "schedulable": false
+    },
+    {
+      "name": "Sensor-Fusion",
+      "wcrt": 88.0,
+      "deadline": 50.0,
+      "schedulable": false
+    },
+    {
+      "name": "Monitor",
+      "wcrt": 155.0,
+      "deadline": 100.0,
+      "schedulable": false
+    },
+    {
+      "name": "Telemetry",
+      "wcrt": 236.2,
+      "deadline": 200.0,
+      "schedulable": false
+    },
+    {
+      "name": "Watchdog",
+      "wcrt": 709.0,
+      "deadline": 500.0,
+      "schedulable": false
+    },
+    {
+      "name": "Update-Manager",
+      "wcrt": null,
+      "deadline": 0.0,
+      "schedulable": null,
+      "note": "sporadic/background \u2014 excluded from RTA"
+    }
+  ]
+}

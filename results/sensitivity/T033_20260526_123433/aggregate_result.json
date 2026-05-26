@@ -1,0 +1,31 @@
+{
+  "experiment_id": "T033",
+  "strategy": "restart",
+  "load": "high",
+  "n_trials": 20,
+  "latency_mean_ms": 12.0581,
+  "latency_std_ms": 2.5083,
+  "latency_ci95": [
+    10.9588,
+    13.1574
+  ],
+  "latency_p5_ms": 10.0,
+  "latency_p95_ms": 17.377,
+  "unavail_mean_ms": 12.0581,
+  "unavail_ci95": [
+    10.9588,
+    13.1574
+  ],
+  "miss_rate_mean": 0.0,
+  "miss_rate_ci95": [
+    0.0,
+    0.0
+  ],
+  "css_score": 0.2043,
+  "rta_predicted_unsafe": true,
+  "sim_observed_unsafe": true,
+  "update_aborted_rate": 0.0,
+  "control_violation_rate": 0.15,
+  "monitor_coverage_deadline": 1.0,
+  "monitor_coverage_cv": 0.0
+}

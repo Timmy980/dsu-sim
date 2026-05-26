@@ -1,0 +1,31 @@
+{
+  "experiment_id": "T114",
+  "strategy": "livepatch",
+  "load": "high",
+  "n_trials": 20,
+  "latency_mean_ms": 12.4291,
+  "latency_std_ms": 1.9251,
+  "latency_ci95": [
+    11.5854,
+    13.2728
+  ],
+  "latency_p5_ms": 10.5,
+  "latency_p95_ms": 15.333,
+  "unavail_mean_ms": 0.0,
+  "unavail_ci95": [
+    0.0,
+    0.0
+  ],
+  "miss_rate_mean": 0.0,
+  "miss_rate_ci95": [
+    0.0,
+    0.0
+  ],
+  "css_score": 0.0151,
+  "rta_predicted_unsafe": true,
+  "sim_observed_unsafe": false,
+  "update_aborted_rate": 0.0,
+  "control_violation_rate": 0.0,
+  "monitor_coverage_deadline": 1.0,
+  "monitor_coverage_cv": 1.0
+}

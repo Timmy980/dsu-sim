@@ -1,0 +1,52 @@
+{
+  "experiment_id": "T005",
+  "strategy": "restart",
+  "load": "high",
+  "schedulable": false,
+  "utilisation": 1.106,
+  "tasks": [
+    {
+      "name": "Control-A",
+      "wcrt": 12.0,
+      "deadline": 20.0,
+      "schedulable": true
+    },
+    {
+      "name": "Control-B",
+      "wcrt": 32.4,
+      "deadline": 40.0,
+      "schedulable": true
+    },
+    {
+      "name": "Sensor-Fusion",
+      "wcrt": 61.0,
+      "deadline": 50.0,
+      "schedulable": false
+    },
+    {
+      "name": "Monitor",
+      "wcrt": 110.0,
+      "deadline": 100.0,
+      "schedulable": false
+    },
+    {
+      "name": "Telemetry",
+      "wcrt": 212.0,
+      "deadline": 200.0,
+      "schedulable": false
+    },
+    {
+      "name": "Watchdog",
+      "wcrt": 541.6,
+      "deadline": 500.0,
+      "schedulable": false
+    },
+    {
+      "name": "Update-Manager",
+      "wcrt": null,
+      "deadline": 0.0,
+      "schedulable": null,
+      "note": "sporadic/background \u2014 excluded from RTA"
+    }
+  ]
+}

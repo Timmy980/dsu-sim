@@ -1,0 +1,58 @@
+{
+  "experiment_id": "E11",
+  "strategy": "versioned",
+  "load": "high",
+  "schedulable": false,
+  "utilisation": 1.706,
+  "tasks": [
+    {
+      "name": "Control-A",
+      "wcrt": 12.0,
+      "deadline": 20.0,
+      "schedulable": true
+    },
+    {
+      "name": "Shadow-Control-A",
+      "wcrt": 24.2,
+      "deadline": 20.0,
+      "schedulable": false
+    },
+    {
+      "name": "Control-B",
+      "wcrt": 56.8,
+      "deadline": 40.0,
+      "schedulable": false
+    },
+    {
+      "name": "Sensor-Fusion",
+      "wcrt": 97.6,
+      "deadline": 50.0,
+      "schedulable": false
+    },
+    {
+      "name": "Monitor",
+      "wcrt": 105.8,
+      "deadline": 100.0,
+      "schedulable": false
+    },
+    {
+      "name": "Telemetry",
+      "wcrt": 289.2,
+      "deadline": 200.0,
+      "schedulable": false
+    },
+    {
+      "name": "Watchdog",
+      "wcrt": 532.8,
+      "deadline": 500.0,
+      "schedulable": false
+    },
+    {
+      "name": "Update-Manager",
+      "wcrt": null,
+      "deadline": 0.0,
+      "schedulable": null,
+      "note": "sporadic/background \u2014 excluded from RTA"
+    }
+  ]
+}

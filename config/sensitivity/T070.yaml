@@ -1,0 +1,115 @@
+experiment_id: T070
+strategy: quiescence
+load: high
+n_trials: 20
+sim_duration_ms: 600
+trigger_time_ms: 150
+update:
+  wcet_ms: 10
+  n_validate: 3
+  patch_cost_ms: 0.5
+scheduler:
+  ctx_switch_ms: 0.2
+  jitter_max_ms: 0.5
+css_weights:
+  deadline: 0.5
+  unavailability: 0.25
+  latency_variance: 0.15
+  abort_rate: 0.1
+tasks:
+- name: Control-A
+  priority: 1
+  period_ms: 20
+  bcet_ms: 3
+  wcet_normal: 6
+  wcet_high: 12
+  wcet_sat: 17
+  deadline_ms: 20
+  criticality: hard
+- name: Control-B
+  priority: 2
+  period_ms: 40
+  bcet_ms: 2
+  wcet_normal: 4
+  wcet_high: 8
+  wcet_sat: 12
+  deadline_ms: 40
+  criticality: hard
+- name: Sensor-Fusion
+  priority: 3
+  period_ms: 50
+  bcet_ms: 3
+  wcet_normal: 5
+  wcet_high: 8
+  wcet_sat: 12
+  deadline_ms: 50
+  criticality: hard
+- name: Monitor
+  priority: 4
+  period_ms: 100
+  bcet_ms: 4
+  wcet_normal: 8
+  wcet_high: 8
+  wcet_sat: 8
+  deadline_ms: 100
+  criticality: soft
+- name: Telemetry
+  priority: 5
+  period_ms: 200
+  bcet_ms: 5
+  wcet_normal: 10
+  wcet_high: 12
+  wcet_sat: 14
+  deadline_ms: 200
+  criticality: soft
+- name: Watchdog
+  priority: 6
+  period_ms: 500
+  bcet_ms: 2
+  wcet_normal: 3
+  wcet_high: 3
+  wcet_sat: 3
+  deadline_ms: 500
+  criticality: soft
+- name: Update-Manager
+  priority: 7
+  period_ms: 0
+  bcet_ms: 0
+  wcet_normal: 10
+  wcet_high: 10
+  wcet_sat: 10
+  deadline_ms: 0
+  criticality: background
+output_dir: results/
+note: 'Trigger timing sensitivity: strategy=quiescence, trigger_time=150ms, load=high.'
+timing_sweep:
+  trigger_ms: 150
+  step_ms: 5
+  hyperperiod_ms: 200
+
+# execution:
+#   enabled: true
+#   isolation: native
+#   duration_sec: 30           # total measurement window per trial (seconds)
+#   warmup_sec: 3              # pre-measurement warm-up
+#   trials: 3                  # number of execution trials
+#
+#   system:
+#     launch_script: ""        # empty -> binary_path is used directly
+#     baseline_path: systems/baseline/app.py
+#     updated_path:  systems/updated/app.py
+#
+#   workload:
+#     type: http               # http | synthetic | realtime
+#     request_rate: 150
+#     concurrency: 15
+#     burst_probability: 0.05
+#     seed: 532
+#
+#   update:
+#     trigger_after_sec: 8           # apply update 8 s into the measurement window
+#     apply_script: ""         # not used for restart strategy
+#
+#   monitoring:
+#     sample_interval_ms: 100
+#     collect_perf: false

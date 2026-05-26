@@ -1,0 +1,157 @@
+[
+  {
+    "timestamp_ms": 0.0,
+    "event_type": "trial_start",
+    "component": "orchestrator",
+    "metadata": {
+      "trial": 2,
+      "seed": 2
+    }
+  },
+  {
+    "timestamp_ms": 0.0,
+    "event_type": "process_launched",
+    "component": "launcher",
+    "metadata": {
+      "pid": 27792,
+      "cmd": [
+        "C:\\Users\\timad\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "systems/baseline/app.py"
+      ]
+    }
+  },
+  {
+    "timestamp_ms": 500.0,
+    "event_type": "process_ready",
+    "component": "launcher",
+    "metadata": {
+      "pid": 27792
+    }
+  },
+  {
+    "timestamp_ms": 516.0,
+    "event_type": "warmup_start",
+    "component": "orchestrator",
+    "metadata": {
+      "warmup_sec": 3
+    }
+  },
+  {
+    "timestamp_ms": 3516.0,
+    "event_type": "warmup_done",
+    "component": "orchestrator",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 3532.0,
+    "event_type": "workload_start",
+    "component": "orchestrator",
+    "metadata": {
+      "type": "http"
+    }
+  },
+  {
+    "timestamp_ms": 8532.0,
+    "event_type": "update_trigger",
+    "component": "orchestrator",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 8532.0,
+    "event_type": "update_trigger",
+    "component": "updater",
+    "metadata": {
+      "strategy": "quiescence"
+    }
+  },
+  {
+    "timestamp_ms": 8532.0,
+    "event_type": "drain_start",
+    "component": "updater",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 8532.0,
+    "event_type": "drain_signal_skipped",
+    "component": "updater",
+    "metadata": {
+      "reason": "SIGUSR1 not available on this platform"
+    }
+  },
+  {
+    "timestamp_ms": 11047.0,
+    "event_type": "drain_timeout",
+    "component": "updater",
+    "metadata": {
+      "pid": 27792,
+      "forced": true,
+      "timeout_s": 2.5
+    }
+  },
+  {
+    "timestamp_ms": 11047.0,
+    "event_type": "drain_done",
+    "component": "updater",
+    "metadata": {
+      "drained": false
+    }
+  },
+  {
+    "timestamp_ms": 11063.0,
+    "event_type": "process_stopped",
+    "component": "launcher",
+    "metadata": {
+      "pid": 27792
+    }
+  },
+  {
+    "timestamp_ms": 11063.0,
+    "event_type": "process_launched",
+    "component": "launcher",
+    "metadata": {
+      "pid": 14100,
+      "cmd": [
+        "C:\\Users\\timad\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "systems/updated/app.py"
+      ]
+    }
+  },
+  {
+    "timestamp_ms": 11579.0,
+    "event_type": "process_ready",
+    "component": "launcher",
+    "metadata": {
+      "pid": 14100
+    }
+  },
+  {
+    "timestamp_ms": 11579.0,
+    "event_type": "patch_applied",
+    "component": "updater",
+    "metadata": {
+      "strategy": "quiescence"
+    }
+  },
+  {
+    "timestamp_ms": 11579.0,
+    "event_type": "resumed",
+    "component": "updater",
+    "metadata": {}
+  },
+  {
+    "timestamp_ms": 33657.0,
+    "event_type": "process_stopped",
+    "component": "launcher",
+    "metadata": {
+      "pid": 14100
+    }
+  },
+  {
+    "timestamp_ms": 33657.0,
+    "event_type": "trial_end",
+    "component": "orchestrator",
+    "metadata": {
+      "trial": 2
+    }
+  }
+]

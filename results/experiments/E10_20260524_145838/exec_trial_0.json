@@ -1,0 +1,19 @@
+{
+  "experiment_id": "E10",
+  "strategy": "versioned",
+  "workload": "http",
+  "seed": 0,
+  "update_latency_ms": 3016.0,
+  "downtime_ms": 0.0,
+  "recovery_time_ms": 0.0,
+  "cpu_utilization_mean": 3.125,
+  "memory_usage_mean_mb": 19.2564,
+  "response_latency_mean_ms": 14.9881,
+  "response_latency_p95_ms": 31.0,
+  "throughput_mean": 30.7217,
+  "dropped_requests": 0,
+  "timeout_count": 0,
+  "error_count": 0,
+  "context_switches": 880,
+  "update_aborted": false
+}
