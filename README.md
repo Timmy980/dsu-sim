@@ -269,3 +269,18 @@ periodic job, matching the simulator's current per-job overhead convention.
 This is a model-consistency improvement, not a formal schedulability proof.
 Update-specific interference and other modelling assumptions still require
 separate validation before analytical predictions are presented as guarantees.
+
+
+### No-update counterfactual baseline
+
+Set `strategy: none` in an experiment YAML to run the periodic workload and
+plant model without triggering a software update. This is the reference
+condition for seed-matched comparisons with DSU strategies. It reports zero
+update latency and unavailability by construction; deadline misses, plant
+invariant violations, and CPU utilisation are still measured over the full
+simulation horizon. Use identical task, load, drift, scheduler, duration, and
+trial-seed settings in baseline and treatment configurations. Seed matching
+alone does not prove identical realised execution traces when treatment
+behaviour changes task execution; interpret paired differences as controlled
+simulation contrasts under the implemented activation-indexed random streams,
+not as formal causal guarantees.
