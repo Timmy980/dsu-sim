@@ -224,3 +224,9 @@ class TestLoadConfigFile:
     def test_missing_file_raises(self, tmp_path):
         with pytest.raises(FileNotFoundError):
             load_config(tmp_path / "nonexistent.yaml")
+
+
+def test_no_update_is_a_valid_counterfactual_strategy():
+    from run_experiment import VALID_STRATEGIES
+
+    assert "none" in VALID_STRATEGIES
