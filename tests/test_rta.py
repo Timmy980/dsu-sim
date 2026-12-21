@@ -137,11 +137,9 @@ class TestResponseTime:
         t1 = make_task("T1", priority=1, period_ms=20, wcet=3)
         t2 = make_task("T2", priority=2, period_ms=40, wcet=4)
         wcets = {"T1": 3.0, "T2": 4.0}
-        # ctx overhead = 0.2 * 1 higher-priority task
-        # R^(0) = 4; R^(1) = 4 + ceil(4/20)*3 + 0.2 = 7.2
-        # R^(2) = 4 + ceil(7.2/20)*3 + 0.2 = 7.2 (converged)
+        # Each job pays one dispatch cost; R = 4.2 + ceil(R/20)*3.2 = 7.4.
         r = _response_time(t2, [t1], wcets, ctx_switch_ms=0.2)
-        assert abs(r - 7.2) < 1e-9
+        assert abs(r - 7.4) < 1e-9
 
     def test_unschedulable_returns_overrun(self):
         # T1: C=5, T=10, D=10. T2: C=8, T=10, D=10.
@@ -282,11 +280,11 @@ class TestStrategyOverhead:
             tasks = _build_augmented_tasks(cfg)
             assert not any(t.name == "Shadow-Control-A" for t in tasks)
 
-    def test_restart_removes_hard_tasks(self):
+    def test_restart_rta_keeps_hard_tasks_for_post_restart_phase(self):
         cfg = make_cfg(strategy="restart")
         tasks = _build_augmented_tasks(cfg)
         active = _tasks_for_strategy(cfg, tasks)
-        assert not any(t.criticality == "hard" for t in active)
+        assert any(t.criticality == "hard" for t in active)
 
     def test_non_restart_keeps_all_tasks(self):
         for strategy in ("quiescence", "livepatch", "versioned"):
