@@ -284,3 +284,26 @@ alone does not prove identical realised execution traces when treatment
 behaviour changes task execution; interpret paired differences as controlled
 simulation contrasts under the implemented activation-indexed random streams,
 not as formal causal guarantees.
+
+
+### Running a paired no-update comparison
+
+Create two YAML files with identical workload, task, timing, drift, and trial
+settings. Set `strategy: none` in the baseline and select one DSU strategy
+(`restart`, `quiescence`, `livepatch`, or `versioned`) in the treatment.
+Then run:
+
+```bash
+python analysis/run_paired_experiment.py \
+  --baseline config/no_update.yaml \
+  --treatment config/restart.yaml \
+  --output-dir results/paired_restart
+```
+
+The runner disables convergence stopping and writes
+`baseline_trials.csv`, `treatment_trials.csv`, and
+`paired_analysis.json`. It reports seed-paired differences for hard deadline
+misses, control-value violations, CPU utilisation, safety-violation incidence,
+and update-abort incidence. This is a seed-matched simulation contrast, not a
+formal causal guarantee or a claim that all realised event traces are
+identical.
