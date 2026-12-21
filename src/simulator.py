@@ -6,7 +6,7 @@ Each trial is an independent SimPy environment seeded by the trial index.
 
 Architecture
 ------------
-- One SimPy PriorityResource (capacity=1) models the single CPU.
+- One SimPy PreemptiveResource (capacity=1) models the single CPU.
 - Each periodic task runs as a SimPy process following the template in
   Section 6.1.  Soft/hard distinction and DSU flags are wired in here;
   the strategy processes (Phase 4) manipulate the flags without touching
@@ -254,11 +254,36 @@ class SimFlags:
         self.plant: PlantState = PlantState(rng, drift_rate_per_ms)
 
 
+# ── Preemptive CPU execution primitive ────────────────────────────────────────
+
+def _run_cpu_job(env: simpy.Environment, cpu: simpy.PreemptiveResource,
+                 priority: int, execution_ms: float, metrics: Metrics) -> Generator:
+    """Execute a CPU job, preserving remaining work across preemptions."""
+    remaining = float(execution_ms)
+    if remaining < 0:
+        raise ValueError("execution_ms must be non-negative")
+    while remaining > 1e-12:
+        with cpu.request(priority=priority, preempt=True) as req:
+            yield req
+            started = env.now
+            metrics.cpu_acquire(started)
+            try:
+                yield env.timeout(remaining)
+            except simpy.Interrupt:
+                elapsed = max(0.0, env.now - started)
+                remaining = max(0.0, remaining - elapsed)
+                metrics.cpu_release(env.now)
+                metrics.preemption_count += 1
+            else:
+                metrics.cpu_release(env.now)
+                remaining = 0.0
+
+
 # ── Task process ──────────────────────────────────────────────────────────────
 
 def task_process(
     env:     simpy.Environment,
-    cpu:     simpy.PriorityResource,
+    cpu:     simpy.PreemptiveResource,
     task:    TaskSpec,
     rng:     np.random.Generator,
     metrics: Metrics,
@@ -310,11 +335,9 @@ def task_process(
             flags.active_task_count += 1
 
         # ── Execute on CPU ───────────────────────────────────────────────────
-        with cpu.request(priority=task.priority) as req:
-            yield req
-            metrics.cpu_acquire(env.now)
-            yield env.timeout(exec_time + cfg.ctx_switch_ms)
-            metrics.cpu_release(env.now)
+        yield env.process(_run_cpu_job(
+            env, cpu, task.priority, exec_time + cfg.ctx_switch_ms, metrics
+        ))
 
         # ── Update active count; signal quiescence if reached ────────────────
         if is_hard:
@@ -375,13 +398,14 @@ def task_process(
 
 def _shadow_task_process(
     env:          simpy.Environment,
-    cpu:          simpy.PriorityResource,
+    cpu:          simpy.PreemptiveResource,
     primary:      TaskSpec,
     rng:          np.random.Generator,
     metrics:      Metrics,
     flags:        SimFlags,
     cfg:          ExperimentConfig,
     trigger_time: float,
+    trial_seed: int,
 ) -> Generator:
     """Shadow control task for Versioned Execution.
 
@@ -391,19 +415,20 @@ def _shadow_task_process(
     exits; latency is still recorded up to the abort point.
     """
     shadow_priority = primary.priority + 1
+    shadow_stream_priority = 100000 + primary.priority
+    activation_index = 0
 
     for _ in range(cfg.n_validate):
-        jitter = rng.uniform(0.0, cfg.jitter_max_ms)
+        jitter = activation_draw(trial_seed, shadow_stream_priority, activation_index, 0).uniform(0.0, cfg.jitter_max_ms)
         yield env.timeout(primary.period_ms + jitter)
 
         release_time = env.now
-        exec_time    = sample_wcet(primary, rng, cfg.load)
+        exec_time = sample_wcet(primary, activation_draw(trial_seed, shadow_stream_priority, activation_index, 1), cfg.load)
+        activation_index += 1
 
-        with cpu.request(priority=shadow_priority) as req:
-            yield req
-            metrics.cpu_acquire(env.now)
-            yield env.timeout(exec_time + cfg.ctx_switch_ms)
-            metrics.cpu_release(env.now)
+        yield env.process(_run_cpu_job(
+            env, cpu, shadow_priority, exec_time + cfg.ctx_switch_ms, metrics
+        ))
 
         if env.now - release_time > primary.deadline_ms:
             metrics.update_aborted = True
@@ -421,16 +446,15 @@ def _shadow_task_process(
     # It continues executing at the primary's priority and period for the
     # remainder of the simulation, maintaining plant regulation.
     while True:
-        jitter = rng.uniform(0.0, cfg.jitter_max_ms)
+        jitter = activation_draw(trial_seed, shadow_stream_priority, activation_index, 0).uniform(0.0, cfg.jitter_max_ms)
         yield env.timeout(primary.period_ms + jitter)
 
-        exec_time = sample_wcet(primary, rng, cfg.load)
+        exec_time = sample_wcet(primary, activation_draw(trial_seed, shadow_stream_priority, activation_index, 1), cfg.load)
+        activation_index += 1
 
-        with cpu.request(priority=primary.priority) as req:
-            yield req
-            metrics.cpu_acquire(env.now)
-            yield env.timeout(exec_time + cfg.ctx_switch_ms)
-            metrics.cpu_release(env.now)
+        yield env.process(_run_cpu_job(
+            env, cpu, primary.priority, exec_time + cfg.ctx_switch_ms, metrics
+        ))
 
         flags.plant.control_update(env.now)
 
@@ -439,7 +463,7 @@ def _shadow_task_process(
 
 def _restart_process(
     env:     simpy.Environment,
-    cpu:     simpy.PriorityResource,
+    cpu:     simpy.PreemptiveResource,
     cfg:     ExperimentConfig,
     metrics: Metrics,
     flags:   SimFlags,
@@ -462,11 +486,7 @@ def _restart_process(
     flags.suspended = True
 
     # Drain: acquire CPU only after any running task finishes.
-    with cpu.request(priority=9999) as drain_req:
-        yield drain_req
-        metrics.cpu_acquire(env.now)
-        yield env.timeout(cfg.update_wcet_ms)
-        metrics.cpu_release(env.now)
+    yield env.process(_run_cpu_job(env, cpu, 9999, cfg.update_wcet_ms, metrics))
 
     flags.suspended = False
 
@@ -477,7 +497,7 @@ def _restart_process(
 
 def _quiescence_process(
     env:     simpy.Environment,
-    cpu:     simpy.PriorityResource,
+    cpu:     simpy.PreemptiveResource,
     cfg:     ExperimentConfig,
     metrics: Metrics,
     flags:   SimFlags,
@@ -511,11 +531,7 @@ def _quiescence_process(
     quiescence_wait = env.now - block_start
 
     # Apply update while hard tasks are idle.
-    with cpu.request(priority=9999) as req:
-        yield req
-        metrics.cpu_acquire(env.now)
-        yield env.timeout(cfg.update_wcet_ms)
-        metrics.cpu_release(env.now)
+    yield env.process(_run_cpu_job(env, cpu, 9999, cfg.update_wcet_ms, metrics))
 
     flags.block_new_activations = False
     metrics.unavailability_ms = cfg.update_wcet_ms
@@ -524,7 +540,7 @@ def _quiescence_process(
 
 def _livepatch_process(
     env:     simpy.Environment,
-    cpu:     simpy.PriorityResource,
+    cpu:     simpy.PreemptiveResource,
     cfg:     ExperimentConfig,
     metrics: Metrics,
     flags:   SimFlags,
@@ -560,11 +576,7 @@ def _livepatch_process(
     yield env.timeout(nominal_wait)
 
     # Acquire CPU at primary task priority — waits for current slice to end.
-    with cpu.request(priority=primary.priority) as req:
-        yield req
-        metrics.cpu_acquire(env.now)
-        yield env.timeout(cfg.patch_cost_ms)
-        metrics.cpu_release(env.now)
+    yield env.process(_run_cpu_job(env, cpu, primary.priority, cfg.patch_cost_ms, metrics))
 
     metrics.unavailability_ms = 0.0
     metrics.latency_ms        = env.now - patch_start
@@ -572,11 +584,12 @@ def _livepatch_process(
 
 def _versioned_process(
     env:     simpy.Environment,
-    cpu:     simpy.PriorityResource,
+    cpu:     simpy.PreemptiveResource,
     cfg:     ExperimentConfig,
     metrics: Metrics,
     flags:   SimFlags,
     rng:     np.random.Generator,
+    trial_seed: int,
 ) -> Generator:
     """Spawn shadow task; on validation success terminate primary.
 
@@ -591,7 +604,7 @@ def _versioned_process(
     trigger_time = env.now
     metrics.unavailability_ms = 0.0
     env.process(
-        _shadow_task_process(env, cpu, primary, rng, metrics, flags, cfg, trigger_time)
+        _shadow_task_process(env, cpu, primary, rng, metrics, flags, cfg, trigger_time, trial_seed)
     )
     yield env.timeout(0)
 
@@ -600,11 +613,12 @@ def _versioned_process(
 
 def _dispatch_strategy(
     env:     simpy.Environment,
-    cpu:     simpy.PriorityResource,
+    cpu:     simpy.PreemptiveResource,
     cfg:     ExperimentConfig,
     metrics: Metrics,
     flags:   SimFlags,
     rng:     np.random.Generator,
+    trial_seed: int,
 ) -> Generator:
     """Wait for the configured trigger time, then run the strategy process."""
     yield env.timeout(cfg.trigger_time_ms)
@@ -615,7 +629,10 @@ def _dispatch_strategy(
         "livepatch":  _livepatch_process,
         "versioned":  _versioned_process,
     }
-    yield env.process(_strategies[cfg.strategy](env, cpu, cfg, metrics, flags, rng))
+    if cfg.strategy == "versioned":
+        yield env.process(_strategies[cfg.strategy](env, cpu, cfg, metrics, flags, rng, trial_seed))
+    else:
+        yield env.process(_strategies[cfg.strategy](env, cpu, cfg, metrics, flags, rng))
 
 
 # ── Single-trial runner ───────────────────────────────────────────────────────
@@ -627,7 +644,7 @@ def _run_trial(
 ) -> SimResult:
     """Run one complete simulation trial; return a populated SimResult."""
     env     = simpy.Environment()
-    cpu     = simpy.PriorityResource(env, capacity=1)
+    cpu     = simpy.PreemptiveResource(env, capacity=1)
     rng     = np.random.default_rng(seed)
     metrics = Metrics()
     flags   = SimFlags(env, rng, getattr(cfg, 'plant_drift_rate_per_ms', _DRIFT_RATE_PER_MS))
@@ -638,7 +655,7 @@ def _run_trial(
             env.process(task_process(env, cpu, task, rng, metrics, flags, cfg, seed))
 
     # Start the DSU strategy process
-    env.process(_dispatch_strategy(env, cpu, cfg, metrics, flags, rng))
+    env.process(_dispatch_strategy(env, cpu, cfg, metrics, flags, rng, seed))
 
     env.run(until=cfg.sim_duration_ms)
 
