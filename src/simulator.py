@@ -92,7 +92,6 @@ class Metrics:
 
     def cpu_acquire(self, now: float) -> None:
         self._cpu_acquire_time = now
-        self.preemption_count += 1
 
     def cpu_release(self, now: float) -> None:
         if self._cpu_acquire_time is not None:
