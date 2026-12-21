@@ -53,9 +53,9 @@ class TestValidConfig:
     def test_parses_default_yaml(self, tmp_path):
         src = Path(__file__).parent.parent / "config" / "default.yaml"
         cfg = load_config(src)
-        assert cfg.experiment_id == "E05"
-        assert cfg.strategy == "quiescence"
-        assert cfg.load == "high"
+        assert cfg.experiment_id == "E01"
+        assert cfg.strategy == "restart"
+        assert cfg.load == "normal"
         assert cfg.n_trials == 50
         assert len(cfg.tasks) == 7
 
