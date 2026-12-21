@@ -26,6 +26,7 @@ from scipy.stats import truncnorm as sp_truncnorm
 
 from models import ExperimentConfig, RTAResult, SimResult, TaskSpec
 from rta import wcet_for_load
+from random_streams import activation_draw
 
 # ── Convergence parameters ────────────────────────────────────
 _CONVERGENCE_WINDOW = 10      # check every N trials
@@ -159,7 +160,10 @@ class PlantState:
         counts.
     """
 
-    def __init__(self, rng: np.random.Generator) -> None:
+    def __init__(self, rng: np.random.Generator, drift_rate_per_ms: float = _DRIFT_RATE_PER_MS) -> None:
+        if drift_rate_per_ms < 0:
+            raise ValueError('drift_rate_per_ms must be non-negative')
+        self.drift_rate_per_ms = float(drift_rate_per_ms)
         self.value: float = 0.0
         self.last_update_time: float = 0.0
         # Randomise drift direction per trial
@@ -179,7 +183,7 @@ class PlantState:
         """
         elapsed = now - self.last_update_time
         if elapsed > 0:
-            self.value += self.sign * _DRIFT_RATE_PER_MS * elapsed
+            self.value += self.sign * self.drift_rate_per_ms * elapsed
             self.last_update_time = now
             if self.value < _C_MIN or self.value > _C_MAX:
                 self.peak_violation = True
@@ -234,7 +238,7 @@ class SimFlags:
     All synchronisation events are created fresh per trial.
     """
 
-    def __init__(self, env: simpy.Environment, rng: np.random.Generator) -> None:
+    def __init__(self, env: simpy.Environment, rng: np.random.Generator, drift_rate_per_ms: float = _DRIFT_RATE_PER_MS) -> None:
         # Restart
         self.suspended: bool = False
 
@@ -247,7 +251,7 @@ class SimFlags:
         self.primary_terminated: bool = False
 
         # Plant state (Section 4.1)
-        self.plant: PlantState = PlantState(rng)
+        self.plant: PlantState = PlantState(rng, drift_rate_per_ms)
 
 
 # ── Task process ──────────────────────────────────────────────────────────────
@@ -260,6 +264,7 @@ def task_process(
     metrics: Metrics,
     flags:   SimFlags,
     cfg:     ExperimentConfig,
+    trial_seed: int,
 ) -> Generator:
     """SimPy process: periodic task.  Runs for the full simulation duration.
 
@@ -276,9 +281,11 @@ def task_process(
     is_primary_control = is_hard and task.priority == 1
     is_monitor = task.name.lower().startswith("monitor")
 
+    activation_index = 0
     while True:
         # ── Wait for next period activation ─────────────────────────────────
-        jitter = rng.uniform(0.0, cfg.jitter_max_ms)
+        jitter_rng = activation_draw(trial_seed, task.priority, activation_index, 0)
+        jitter = jitter_rng.uniform(0.0, cfg.jitter_max_ms)
         yield env.timeout(task.period_ms + jitter)
 
         # Versioned Execution: primary stops once shadow has taken over
@@ -287,6 +294,8 @@ def task_process(
 
         release_time = env.now
         metrics.record_activation(task.criticality)
+        wcet_rng = activation_draw(trial_seed, task.priority, activation_index, 1)
+        activation_index += 1
 
         # ── Strategy-driven activation suppression ───────────────────────────
         if is_hard and flags.suspended:
@@ -294,7 +303,7 @@ def task_process(
         if is_hard and flags.block_new_activations:
             continue
 
-        exec_time = sample_wcet(task, rng, cfg.load)
+        exec_time = sample_wcet(task, wcet_rng, cfg.load)
 
         # ── Quiescence: track how many hard tasks are executing ───────────────
         if is_hard:
@@ -621,12 +630,12 @@ def _run_trial(
     cpu     = simpy.PriorityResource(env, capacity=1)
     rng     = np.random.default_rng(seed)
     metrics = Metrics()
-    flags   = SimFlags(env, rng)
+    flags   = SimFlags(env, rng, getattr(cfg, 'plant_drift_rate_per_ms', _DRIFT_RATE_PER_MS))
 
     # Start all periodic, non-background tasks
     for task in cfg.tasks:
         if task.period_ms > 0 and task.criticality != "background":
-            env.process(task_process(env, cpu, task, rng, metrics, flags, cfg))
+            env.process(task_process(env, cpu, task, rng, metrics, flags, cfg, seed))
 
     # Start the DSU strategy process
     env.process(_dispatch_strategy(env, cpu, cfg, metrics, flags, rng))
