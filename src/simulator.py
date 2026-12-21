@@ -653,8 +653,10 @@ def _run_trial(
         if task.period_ms > 0 and task.criticality != "background":
             env.process(task_process(env, cpu, task, rng, metrics, flags, cfg, seed))
 
-    # Start the DSU strategy process
-    env.process(_dispatch_strategy(env, cpu, cfg, metrics, flags, rng, seed))
+    # A no-update run is the counterfactual baseline: execute the same
+    # periodic workload and plant model, but do not schedule any update.
+    if cfg.strategy != "none":
+        env.process(_dispatch_strategy(env, cpu, cfg, metrics, flags, rng, seed))
 
     env.run(until=cfg.sim_duration_ms)
 
