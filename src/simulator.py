@@ -728,18 +728,20 @@ def _converged(results: list[SimResult]) -> bool:
 def run_simulation(
     cfg:        ExperimentConfig,
     rta_result: RTAResult,
+    stop_on_convergence: bool = True,
 ) -> list[SimResult]:
-    """Run up to cfg.n_trials trials with early stopping on convergence.
+    """Run trials with optional convergence stopping.
 
-    Each trial uses seed = trial_index.
+    Paired experiments should set stop_on_convergence=False so both arms
+    retain the same complete seed set.
     """
     results: list[SimResult] = []
 
     for trial in range(cfg.n_trials):
         results.append(_run_trial(cfg, rta_result, seed=trial))
 
-        # Check for convergence after minimum trials, every WINDOW trials
-        if (len(results) >= _CONVERGENCE_MIN
+        if (stop_on_convergence
+                and len(results) >= _CONVERGENCE_MIN
                 and len(results) % _CONVERGENCE_WINDOW == 0
                 and _converged(results)):
             break
