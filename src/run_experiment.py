@@ -68,6 +68,10 @@ def _parse_and_validate(raw: dict, source: Path) -> ExperimentConfig:
 
     # Optional execution block — absent or enabled:false → None
     execution = _parse_execution_config(raw.get("execution", {}), errors)
+    plant = raw.get("plant", {})
+    plant_drift_rate_per_ms = float(plant.get("drift_rate_per_ms", 0.02))
+    if plant_drift_rate_per_ms < 0:
+        errors.append("plant.drift_rate_per_ms must be non-negative")
 
     # Field-level validation
     if strategy is not None and strategy not in VALID_STRATEGIES:
@@ -114,6 +118,7 @@ def _parse_and_validate(raw: dict, source: Path) -> ExperimentConfig:
         css_weights=css_weights,
         tasks=tasks,
         execution=execution,
+        plant_drift_rate_per_ms=plant_drift_rate_per_ms,
     )
 
 
