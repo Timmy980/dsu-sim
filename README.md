@@ -253,3 +253,19 @@ dsu-sim/
   requirements.txt
   README.md
 ```
+
+
+### Preemptive scheduling model
+
+The simulation CPU uses SimPy's `PreemptiveResource`. A higher-priority job
+interrupts a lower-priority job; the interrupted job retains its remaining
+execution demand and resumes when the CPU becomes available. Preemption counts
+record actual interruptions, not ordinary CPU acquisitions. The regression
+test `tests/test_preemptive_cpu.py` checks that a high-priority arrival
+preempts a low-priority job and that the low-priority job later resumes.
+
+The response-time analysis includes one dispatch/context-switch cost per
+periodic job, matching the simulator's current per-job overhead convention.
+This is a model-consistency improvement, not a formal schedulability proof.
+Update-specific interference and other modelling assumptions still require
+separate validation before analytical predictions are presented as guarantees.
