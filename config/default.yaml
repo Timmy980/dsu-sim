@@ -1,5 +1,7 @@
 experiment_id: E01
 strategy: restart
+plant:
+  drift_rate_per_ms: 0.02
 load: normal
 n_trials: 50
 sim_duration_ms: 600
