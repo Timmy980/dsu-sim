@@ -15,7 +15,7 @@ import yaml
 
 from models import ExperimentConfig, ExecutionConfig, TaskSpec
 
-VALID_STRATEGIES = {"restart", "quiescence", "livepatch", "versioned"}
+VALID_STRATEGIES = {"none", "restart", "quiescence", "livepatch", "versioned"}
 VALID_LOADS = {"normal", "high", "sat"}
 VALID_CRITICALITIES = {"hard", "soft", "background"}
 
