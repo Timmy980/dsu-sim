@@ -2,6 +2,7 @@ from pathlib import Path
 import sys
 import pytest
 
+pytest.importorskip("simpy")
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "analysis"))
 from run_paired_experiment import _comparable_config
 
