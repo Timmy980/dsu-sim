@@ -64,6 +64,8 @@ def _response_time(
     c_i = wcets[task.name]
     deadline = task.deadline_ms
 
+    # The simulator charges one dispatch/context-switch cost to every job.
+    c_i += ctx_switch_ms
     r = c_i
     for _ in range(_MAX_ITER):
         # Interference + per-preemption context-switch cost combined
@@ -119,12 +121,13 @@ def _analyse_task_set(
     return results
 
 
-def _utilisation(tasks: list[TaskSpec], wcets: dict[str, float]) -> float:
-    """CPU utilisation: sum of C_i / T_i for periodic tasks."""
+def _utilisation(tasks: list[TaskSpec], wcets: dict[str, float],
+                 ctx_switch_ms: float = 0.0) -> float:
+    """CPU utilisation including one dispatch cost per periodic activation."""
     total = 0.0
     for t in tasks:
         if t.period_ms > 0:
-            total += wcets[t.name] / t.period_ms
+            total += (wcets[t.name] + ctx_switch_ms) / t.period_ms
     return round(total, 4)
 
 
@@ -267,7 +270,7 @@ def run_rta(cfg: ExperimentConfig) -> RTAResult:
         r["schedulable"] is True or r["schedulable"] is None
         for r in task_results
     )
-    util = _utilisation(active_tasks, wcets)
+    util = _utilisation(active_tasks, wcets, cfg.ctx_switch_ms)
 
     return RTAResult(
         experiment_id=cfg.experiment_id,
