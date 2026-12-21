@@ -54,6 +54,7 @@ class ExperimentConfig:
     css_weights: dict       # {'deadline': 0.5, 'unavail': 0.3, 'latency_var': 0.2}
     tasks: list[TaskSpec]
     execution: ExecutionConfig | None = None
+    plant_drift_rate_per_ms: float = 0.02
 
 
 @dataclass
